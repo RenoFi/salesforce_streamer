@@ -8,7 +8,12 @@ Gem::Specification.new do |spec|
   spec.authors = ["Scott Serok", "RenoFi Engineering Team"]
   spec.email = ["scott@renofi.com", "engineering@renofi.com"]
 
-  spec.summary = "A wrapper around the Restforce Streaming API with a built-in PushTopic manager."
+  spec.summary = "[No longer maintained] A wrapper around the Restforce Streaming API with a built-in PushTopic manager."
+  spec.post_install_message = <<~MESSAGE
+    salesforce_streamer is no longer maintained: there will be no new releases.
+    PushTopics are a legacy Salesforce product; consider Change Data Capture or
+    platform events over the Pub/Sub API. See the README for details.
+  MESSAGE
   spec.homepage = "https://github.com/renofi/salesforce_streamer"
   spec.license = "MIT"
 

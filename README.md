@@ -3,6 +3,17 @@
 
 # salesforce_streamer
 
+> [!WARNING]
+> **This gem is no longer maintained.** RenoFi has moved its Salesforce streaming to the
+> [Pub/Sub API](https://developer.salesforce.com/docs/platform/pub-sub-api/overview) and no
+> longer uses PushTopics. There will be no new features, bug fixes, dependency updates or
+> support for new Ruby versions, and issues and pull requests are not monitored.
+>
+> PushTopic events and the Streaming API they run on are legacy Salesforce products: they
+> still work, but Salesforce recommends Change Data Capture or platform events over the
+> Pub/Sub API for new work. Version 2.14.1 is the last release. The code stays available
+> under its MIT license, so you are welcome to fork it.
+
 A wrapper around the Restforce Streaming API to receive real time updates from
 your Salesforce instance with a built-in PushTopic manager.
 
