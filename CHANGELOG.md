@@ -7,8 +7,7 @@ changes are logged in the change log.
 
 v2.14.1 Last release: the gem is no longer maintained. See the README.
 
-Ruby 4.1: eventmachine 1.2.7 doesn't compile, so pin it to a master commit in
-your Gemfile (see this repo's Gemfile).
+Ruby 4.1 is not supported: eventmachine 1.2.7 doesn't compile on it.
 
 ## 2026-01-23 Krzysztof Knapik
 
