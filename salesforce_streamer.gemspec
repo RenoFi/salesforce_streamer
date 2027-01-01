@@ -29,7 +29,7 @@ Gem::Specification.new do |spec|
   spec.executables = spec.files.grep(%r{^exe/}) { |f| File.basename(f) }
   spec.require_paths = ["lib"]
 
-  spec.required_ruby_version = Gem::Requirement.new(">= 3.4.0")
+  spec.required_ruby_version = Gem::Requirement.new(">= 3.4.0", "< 4.1")
 
   spec.add_dependency "cookiejar", "~> 0.3"
   spec.add_dependency "dry-initializer", "~> 3.1"
