@@ -3,11 +3,13 @@
 Sorted so that the most recent change logs are near the top. Only significant
 changes are logged in the change log.
 
+## 2027-01-01 Krzysztof Knapik
+
+v2.15.0 Last release. Require Ruby below 4.1: eventmachine 1.2.7 doesn't compile on it.
+
 ## 2026-12-31 Krzysztof Knapik
 
-v2.14.1 Last release: the gem is no longer maintained. See the README.
-
-Ruby 4.1 is not supported: eventmachine 1.2.7 doesn't compile on it.
+v2.14.1 The gem is no longer maintained. See the README.
 
 ## 2026-01-23 Krzysztof Knapik
 

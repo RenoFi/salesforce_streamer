@@ -11,7 +11,7 @@
 >
 > PushTopic events and the Streaming API they run on are legacy Salesforce products: they
 > still work, but Salesforce recommends Change Data Capture or platform events over the
-> Pub/Sub API for new work. Version 2.14.1 is the last release. The code stays available
+> Pub/Sub API for new work. Version 2.15.0 is the last release. The code stays available
 > under its MIT license, so you are welcome to fork it.
 
 A wrapper around the Restforce Streaming API to receive real time updates from
