@@ -36,7 +36,7 @@ updates:
       time: "11:00"
       timezone: "UTC"
     cooldown:
-      default-days: 2
+      default-days: 3
     commit-message:
       prefix: "[dependabot]"
     groups:
